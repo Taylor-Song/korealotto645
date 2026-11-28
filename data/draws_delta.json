@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "baseDrawNo": 1204,
-  "updatedAt": "2026-11-21T18:29:07.029994Z",
-  "latestDrawNo": 1251,
+  "updatedAt": "2026-11-28T19:22:23.345246Z",
+  "latestDrawNo": 1252,
   "draws": [
     {
       "drawNo": 1205,
@@ -755,6 +755,22 @@
       "firstWinnerCount": 14,
       "firstPrizeAmount": 2068843286,
       "totalSellAmount": 116992886000
+    },
+    {
+      "drawNo": 1252,
+      "drawDate": "2026-11-28",
+      "numbers": [
+        9,
+        19,
+        23,
+        28,
+        33,
+        44
+      ],
+      "bonusNumber": 43,
+      "firstWinnerCount": 16,
+      "firstPrizeAmount": 1759099758,
+      "totalSellAmount": 118670143000
     }
   ]
 }
